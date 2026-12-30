@@ -1,0 +1,154 @@
+
+#cele-focus-studio{color-scheme:light dark;--page:light-dark(#f6f6f2,#171b1c);--paper:light-dark(#fff,#222728);--ink:light-dark(#262c33,#eef0ed);--muted:light-dark(#747b7b,#acb4b3);--line:light-dark(#e9e9e4,#3a4141);--soft:light-dark(#efefe9,#2b3131);--nav:light-dark(#fdfdfa,#202627);--forest:light-dark(#38674e,#a9d9b6);--forestbg:light-dark(#e7f0e7,#293d30);--green:light-dark(#83a991,#8cc49b);--blue:light-dark(#6e9ac5,#83b3dc);--red:light-dark(#ce8286,#d99ca0);--heat1:light-dark(#e5efe4,#304636);--heat2:light-dark(#c3dcc7,#42674e);--heat3:light-dark(#85b394,#5e936c);--heat4:light-dark(#477d60,#a6d0b1);--heat4ink:light-dark(#fff,#203b2a);font:13px/1.5 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--page);color:var(--ink);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-sizing:border-box}
+#cele-focus-studio *{box-sizing:border-box}
+#cele-focus-studio [hidden]{display:none!important}
+#cele-focus-studio h1,#cele-focus-studio h2,#cele-focus-studio h3,#cele-focus-studio p{margin:0}
+#cele-focus-studio button,#cele-focus-studio select{font:inherit;color:inherit}
+#cele-focus-studio .chrome{display:flex;align-items:center;gap:27px;padding:0 30px;min-height:69px;border-bottom:1px solid var(--line);background:var(--nav)}
+#cele-focus-studio .brand{display:flex;align-items:center;gap:9px;white-space:nowrap;font-weight:650;font-size:15px;letter-spacing:-.5px}
+#cele-focus-studio .monogram{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:light-dark(#263b33,#d3e7d8);color:light-dark(#e5f3e5,#24352b);font-size:15px;letter-spacing:-1px;font-weight:700}
+#cele-focus-studio .navlinks{display:flex;gap:21px;align-self:stretch;flex:1;min-width:0}
+#cele-focus-studio .navitem{display:flex;align-items:center;position:relative;color:var(--muted);white-space:nowrap;font-size:12px;font-weight:500}
+#cele-focus-studio .navitem.active{color:var(--ink);font-weight:650}
+#cele-focus-studio .navitem.active:after{position:absolute;content:"";height:2px;background:var(--forest);bottom:0;left:0;right:0}
+#cele-focus-studio .avatar{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--forestbg);color:var(--forest);display:grid;place-items:center;font-size:11px;font-weight:600;flex-shrink:0}
+#cele-focus-studio .main{padding:29px 30px 36px;max-width:1200px;margin:auto}
+#cele-focus-studio .titleline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:19px}
+#cele-focus-studio h1{font-size:clamp(27px,3vw,35px);letter-spacing:-1.5px;line-height:1.2;font-weight:560}
+#cele-focus-studio .daylabel{color:var(--muted);font-size:12px}
+#cele-focus-studio .tabs{display:flex;gap:25px;border-bottom:1px solid var(--line);margin-bottom:22px}
+#cele-focus-studio .tab{display:flex;align-items:center;gap:7px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font-size:13px;font-weight:500;padding:0 0 12px}
+#cele-focus-studio .tab svg{width:16px;height:16px}
+#cele-focus-studio .tab[aria-pressed="true"]{color:var(--ink);border-color:var(--forest);font-weight:650}
+#cele-focus-studio .timer-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:25px;align-items:start}
+#cele-focus-studio .timer-surface{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px 22px 21px;text-align:center}
+#cele-focus-studio .timer-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#cele-focus-studio .pillset{display:inline-flex;gap:3px;background:var(--soft);padding:3px;border-radius:9px}
+#cele-focus-studio .pillset button{background:transparent;border:0;padding:6px 11px;border-radius:6px;color:var(--muted);font-size:12px;white-space:nowrap;font-weight:500}
+#cele-focus-studio .pillset button[aria-pressed="true"]{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 3px #00000012}
+#cele-focus-studio button:disabled,#cele-focus-studio select:disabled{opacity:.55}
+#cele-focus-studio .duration-select{background:var(--page);border:1px solid var(--line);border-radius:7px;padding:7px 10px;font-size:12px}
+#cele-focus-studio .phase-choices{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin-top:21px}
+#cele-focus-studio .phase-choices button{border:0;background:transparent;color:var(--muted);padding:6px 10px;font-size:12px;border-radius:6px;font-weight:500}
+#cele-focus-studio .phase-choices button[aria-pressed="true"]{background:var(--forestbg);color:var(--forest);font-weight:600}
+#cele-focus-studio .dial{width:min(100%,232px);aspect-ratio:1;border-radius:50%;margin:19px auto 19px;background:conic-gradient(var(--forest) var(--pct,0%),var(--forestbg) 0%);padding:6px;display:grid;place-items:center}
+#cele-focus-studio .dialinner{width:100%;height:100%;border-radius:50%;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+#cele-focus-studio .digits{font-size:clamp(43px,6vw,61px);font-weight:520;letter-spacing:-3px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+#cele-focus-studio .dialstatus{font-size:12px;color:var(--muted)}
+#cele-focus-studio .subjectfield{margin:0 auto 17px;text-align:left;max-width:330px}
+#cele-focus-studio .subjectfield label{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}
+#cele-focus-studio .subjectfield select{border:1px solid var(--line);background:var(--page);border-radius:8px;padding:10px 11px;width:100%;min-width:0;font-size:13px}
+#cele-focus-studio .actions{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+#cele-focus-studio .primary{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:light-dark(#305341,#b8dcbe);color:light-dark(#fff,#22392a);border:0;border-radius:9px;padding:10px 20px;font-size:13px;font-weight:600;min-height:43px}
+#cele-focus-studio .primary svg{width:16px;height:16px}
+#cele-focus-studio .secondary{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--paper);color:var(--muted);border:1px solid var(--line);border-radius:9px;padding:10px 14px;min-height:43px;font-size:12px;font-weight:500}
+#cele-focus-studio .secondary svg{width:15px;height:15px}
+#cele-focus-studio .sessionmsg{min-height:18px;color:var(--forest);font-size:11px;margin-top:10px}
+#cele-focus-studio .today-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+#cele-focus-studio .section-h{font-size:19px;font-weight:600;letter-spacing:-.5px}
+#cele-focus-studio .quiet{display:flex;align-items:center;gap:5px;background:none;border:0;padding:5px 0;color:var(--forest);font-size:12px;font-weight:550;white-space:nowrap}
+#cele-focus-studio .quiet svg{width:13px;height:13px}
+#cele-focus-studio .daily-total{padding:20px 0 19px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:19px}
+#cele-focus-studio .daily-total .label{font-size:12px;color:var(--muted);margin-bottom:6px}
+#cele-focus-studio .total-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+#cele-focus-studio .total-line strong{font-size:37px;font-weight:540;letter-spacing:-1.5px;line-height:1.1}
+#cele-focus-studio .total-line span{font-size:12px;color:var(--muted)}
+#cele-focus-studio .category-stack{height:6px;background:var(--soft);border-radius:7px;display:flex;overflow:hidden;margin-top:15px}
+#cele-focus-studio .category-stack span{height:100%;display:block}
+#cele-focus-studio .mste{--cat:var(--green)}
+#cele-focus-studio .hge{--cat:var(--blue)}
+#cele-focus-studio .psad{--cat:var(--red)}
+#cele-focus-studio .general{--cat:var(--muted)}
+#cele-focus-studio .category-stack span{background:var(--cat)}
+#cele-focus-studio .cat-caption{display:flex;flex-wrap:wrap;gap:11px;color:var(--muted);font-size:11px;margin-top:9px}
+#cele-focus-studio .cat-caption span{display:inline-flex;align-items:center;gap:5px}
+#cele-focus-studio .dot{width:8px;height:8px;border-radius:50%;background:var(--cat);display:inline-block;flex-shrink:0}
+#cele-focus-studio .logtitle{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+#cele-focus-studio .logtitle h3{font-size:14px;font-weight:600}
+#cele-focus-studio .logtitle span{font-size:11px;color:var(--muted)}
+#cele-focus-studio .log{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#cele-focus-studio .logrow{display:flex;align-items:center;gap:11px;padding:13px 12px;border-bottom:1px solid var(--line)}
+#cele-focus-studio .logrow:last-child{border:0}
+#cele-focus-studio .logrow .stripe{width:4px;height:32px;border-radius:3px;background:var(--cat);flex-shrink:0}
+#cele-focus-studio .logbody{flex:1;min-width:0}
+#cele-focus-studio .logbody strong{font-size:13px;font-weight:550;display:block;overflow-wrap:anywhere}
+#cele-focus-studio .logbody small{font-size:11px;color:var(--muted);display:block;margin-top:3px}
+#cele-focus-studio .logtime{font-size:12px;font-weight:600;white-space:nowrap}
+#cele-focus-studio .sample-note{font-size:11px;color:var(--muted);margin-top:12px}
+#cele-focus-studio .insight-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+#cele-focus-studio .insight-head .label{color:var(--muted);font-size:12px}
+#cele-focus-studio .insight-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}
+#cele-focus-studio .heatcard{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 17px 16px}
+#cele-focus-studio .monthhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+#cele-focus-studio .monthname{font-size:18px;letter-spacing:-.4px;font-weight:600}
+#cele-focus-studio .monthnav{display:flex;gap:4px}
+#cele-focus-studio .arrow{height:31px;width:31px;border:1px solid var(--line);background:var(--paper);border-radius:7px;display:grid;place-items:center}
+#cele-focus-studio .arrow svg{width:15px;height:15px}
+#cele-focus-studio .heatmap{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+#cele-focus-studio .weekday{min-height:24px;text-align:center;font-size:11px;color:var(--muted)}
+#cele-focus-studio .heatcell{min-width:0;border:0;min-height:54px;padding:7px 2px;border-radius:7px;background:var(--soft);color:var(--ink);display:flex;align-items:center;justify-content:space-between;flex-direction:column;gap:3px;font-variant-numeric:tabular-nums;line-height:1.2}
+#cele-focus-studio .heatcell .num{font-size:12px;font-weight:550}
+#cele-focus-studio .heatcell .amount{font-size:11px;font-weight:500;color:inherit}
+#cele-focus-studio .heatcell.lvl1{background:var(--heat1)}
+#cele-focus-studio .heatcell.lvl2{background:var(--heat2)}
+#cele-focus-studio .heatcell.lvl3{background:var(--heat3)}
+#cele-focus-studio .heatcell.lvl4{background:var(--heat4);color:var(--heat4ink)}
+#cele-focus-studio .heatcell.other{background:transparent;color:var(--muted);opacity:.7}
+#cele-focus-studio .heatcell.selected{outline:2px solid var(--forest);outline-offset:1px}
+#cele-focus-studio .heatlegend{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:18px;font-size:11px;color:var(--muted)}
+#cele-focus-studio .scale{display:flex;align-items:center;gap:4px}
+#cele-focus-studio .swatch{width:15px;height:15px;border-radius:3px;background:var(--soft);flex-shrink:0}
+#cele-focus-studio .swatch.lvl1{background:var(--heat1)}
+#cele-focus-studio .swatch.lvl2{background:var(--heat2)}
+#cele-focus-studio .swatch.lvl3{background:var(--heat3)}
+#cele-focus-studio .swatch.lvl4{background:var(--heat4)}
+#cele-focus-studio .monthtotal{font-weight:600;color:var(--ink)}
+#cele-focus-studio .insight-detail{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:19px 18px}
+#cele-focus-studio .perioddetail{font-size:12px;color:var(--muted);margin-bottom:5px}
+#cele-focus-studio .detail-title{font-size:18px;font-weight:600;letter-spacing:-.4px;margin-bottom:18px}
+#cele-focus-studio .big-total{padding:5px 0 17px;border-bottom:1px solid var(--line)}
+#cele-focus-studio .big-total span{font-size:12px;color:var(--muted);display:block;margin-bottom:5px}
+#cele-focus-studio .big-total b{font-size:36px;line-height:1.05;font-weight:550;letter-spacing:-1.5px;display:block;font-variant-numeric:tabular-nums}
+#cele-focus-studio .metrics{display:grid;grid-template-columns:1fr 1fr;gap:15px 10px;padding:17px 0;border-bottom:1px solid var(--line)}
+#cele-focus-studio .metric span{font-size:11px;color:var(--muted);display:block;margin-bottom:6px}
+#cele-focus-studio .metric strong{font-size:17px;line-height:1.2;font-weight:550;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+#cele-focus-studio .breakdown{margin-top:17px}
+#cele-focus-studio .breakdown h3{font-size:14px;font-weight:600}
+#cele-focus-studio .splitrow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12px}
+#cele-focus-studio .splitrow span{display:flex;gap:6px;align-items:center;color:var(--muted)}
+#cele-focus-studio .splitrow strong{font-size:12px;font-weight:550}
+#cele-focus-studio .empty{padding:18px 13px;color:var(--muted);font-size:12px}
+#cele-focus-studio .detail-log{margin-top:21px}
+#cele-focus-studio .detail-log h2{font-size:17px;font-weight:600;letter-spacing:-.3px;margin-bottom:11px}
+@media(max-width:850px){
+ #cele-focus-studio .chrome{padding:12px 18px;gap:14px;flex-wrap:wrap}
+ #cele-focus-studio .navlinks{order:3;flex-basis:100%;gap:18px;min-height:29px;flex-wrap:wrap}
+ #cele-focus-studio .avatar{margin-left:auto}
+ #cele-focus-studio .main{padding:24px 18px 28px}
+ #cele-focus-studio .timer-layout{gap:17px}
+ #cele-focus-studio .timer-surface{padding:17px 15px}
+ #cele-focus-studio .insight-layout{gap:13px}
+ #cele-focus-studio .heatcard,#cele-focus-studio .insight-detail{padding:15px 12px}
+ #cele-focus-studio .heatmap{gap:4px}
+ #cele-focus-studio .heatcell{min-height:49px}
+}
+@media(max-width:640px){
+ #cele-focus-studio .timer-layout,#cele-focus-studio .insight-layout{grid-template-columns:1fr;gap:23px}
+ #cele-focus-studio .main{padding:22px 15px 26px}
+ #cele-focus-studio .navlinks{gap:13px}
+ #cele-focus-studio .navitem{font-size:11px;padding-bottom:7px}
+ #cele-focus-studio .heatcell{min-height:54px}
+ #cele-focus-studio .daylabel{font-size:11px;text-align:right}
+ #cele-focus-studio .timer-surface{padding:19px 15px}
+ #cele-focus-studio .dial{width:min(100%,220px)}
+ #cele-focus-studio .subjectfield select{font-size:16px}
+}
+@media(max-width:360px){
+ #cele-focus-studio .heatmap{gap:3px}
+ #cele-focus-studio .heatcell{min-height:48px}
+ #cele-focus-studio .heatcell .amount{font-size:11px}
+ #cele-focus-studio .timer-top{justify-content:center}
+ #cele-focus-studio .heatcard{padding:13px 8px}
+}
+
+#cele-focus-studio{border:0!important;border-radius:0!important;background:transparent!important;overflow:visible!important;font-size:14px}

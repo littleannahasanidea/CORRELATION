@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "CELE Review HQ 2027",
+  "short_name": "Review HQ",
+  "description": "A personal CELE review planner, subject library, focus timer, practice bank, and examination tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f6f2",
+  "theme_color": "#263d36",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}

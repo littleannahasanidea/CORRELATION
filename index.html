@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#263d36"><meta name="description" content="Your personal Civil Engineering Licensure Examination review hub.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>CELE Review HQ</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./home.css">
+<link rel="stylesheet" href="./schedule.css">
+<link rel="stylesheet" href="./library.css">
+<link rel="stylesheet" href="./focus.css">
+<link rel="stylesheet" href="./practice.css">
+<script defer src="./seeds.js"></script>
+<script defer src="./icons.js"></script>
+<script defer src="./data.js"></script>
+<script defer src="./home.js"></script>
+<script defer src="./schedule.js"></script>
+<script defer src="./library.js"></script>
+<script defer src="./focus.js"></script>
+<script defer src="./practice.js"></script>
+<script defer src="./install.js"></script>
+</head><body>
+<header class="app-header"><div class="app-chrome"><div class="app-brand"><span class="app-mark">CE</span> Review HQ</div>
+<nav aria-label="Main navigation" class="app-nav">
+<button type="button" data-app-page="overview" class="active" aria-current="page">Overview</button>
+<button type="button" data-app-page="schedule">Schedule</button>
+<button type="button" data-app-page="library">Subject Library</button>
+<button type="button" data-app-page="focus">Focus</button>
+<button type="button" data-app-page="practice">Practice</button>
+<button type="button" data-app-page="exams">Exam Tracker</button>
+</nav><div class="app-tools"><button type="button" id="app-install" class="app-icon" aria-label="Install Review HQ" title="Install Review HQ" hidden><i data-lucide="download"></i></button><button type="button" class="app-icon" id="app-settings" aria-label="Personalization and backup" title="Personalization and backup"><i data-lucide="settings-2"></i></button><span class="app-avatar" data-app-avatar>ER</span></div></div></header>
+<main id="app-pages"><section id="home-page" class="app-page">
+  <div class="muted-text" id="home-date"></div>
+  <div class="home-greet"><h1 class="page-title" id="home-greeting"></h1><div class="home-streak"><span class="flame"><i data-lucide="flame"></i></span><div><strong id="home-streak"></strong><button id="home-log-day" type="button">Log today</button></div></div></div>
+  <div class="hero"><section class="goal" id="home-goal"></section><section class="next-exam" id="home-next"></section></div>
+  <div class="columns">
+    <section><div class="sectionhead"><div><h2>Today's schedule</h2><p class="sectionmeta" id="home-week-focus"></p></div><div class="progress-summary" id="home-progress"></div></div><div class="ledger" id="home-tasks"></div><button type="button" class="app-quiet" id="home-plan-link" style="margin-top:9px">Open My Study Planner <i data-lucide="arrow-up-right"></i></button></section>
+    <div class="right"><section><div class="sectionhead"><h2>Due dates</h2><button type="button" class="app-quiet" data-home-add="dues"><i data-lucide="plus"></i> Add</button></div><div id="home-dues"></div></section><section><div class="sectionhead"><h2>Reminders</h2><button type="button" class="app-quiet" data-home-add="reminders"><i data-lucide="plus"></i> Add</button></div><div id="home-reminders"></div></section></div>
+  </div>
+</section>
+<dialog id="settings-dialog" class="app-dialog"><div class="dialog-header"><h2>Personalize your workspace</h2><button class="app-quiet" type="button" data-close-dialog="settings-dialog"><i data-lucide="x"></i> Close</button></div>
+<form id="settings-form">
+  <div class="form-grid">
+    <label class="wide">Name<input class="field" name="name" required maxlength="120"></label><label class="wide">Study goal / program<input class="field" name="goal" required maxlength="180"></label>
+    <label>Target board exam date<input type="date" class="field" name="examDate"></label><label>Accent color<input type="color" class="field" name="accent"></label>
+    <label>Profile photo<input type="file" class="field" name="photo" accept="image/png,image/jpeg,image/webp,image/gif"><button type="button" class="app-quiet" data-clear-photo="photo">Remove photo</button></label>
+    <label>Cover photo<input type="file" class="field" name="cover" accept="image/png,image/jpeg,image/webp,image/gif"><button type="button" class="app-quiet" data-clear-photo="cover">Remove cover</button></label>
+  </div>
+  <p class="dialog-error" id="settings-error" hidden></p>
+  <footer><button type="submit" class="app-primary">Save personalization</button></footer>
+</form>
+<div style="margin-top:22px;border-top:1px solid var(--line);padding-top:16px"><h3 style="font-size:15px;letter-spacing:-.25px">Data and backups</h3><p class="muted-text" style="margin:7px 0 12px">Your review records are stored on this device. Export regularly, especially before replacing the app or changing devices.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="app-secondary" id="app-backup"><i data-lucide="download"></i> Export backup</button><button type="button" class="app-secondary" id="app-import"><i data-lucide="upload"></i> Restore backup</button><input type="file" accept=".json,application/json" id="app-restore-file" hidden></div></div>
+</dialog>
+<dialog id="home-item-dialog" class="app-dialog"><div class="dialog-header"><h2 id="home-item-title">Add reminder</h2><button type="button" class="app-quiet" data-close-dialog="home-item-dialog">Close</button></div><form id="home-item-form"><div class="form-grid"><label class="wide">Description<input class="field" required name="title" maxlength="500"></label><label id="home-item-date-label" class="wide">Due date<input class="field" type="date" name="date"></label></div><footer><button class="app-secondary" type="button" id="home-delete-item" hidden>Delete</button><button class="app-primary" type="submit">Save</button></footer></form></dialog>
+
+<section id="schedule-page" class="app-page" hidden>
+  <h1 class="page-title">Schedule</h1>
+  <div class="schedule-tabs" role="group" aria-label="Calendar"><button type="button" class="schedule-tab" data-calendar="official" aria-pressed="true"><i data-lucide="calendar-days"></i> Review Calendar</button><button type="button" class="schedule-tab" data-calendar="personal" aria-pressed="false"><i data-lucide="calendar-range"></i> My Study Planner</button></div>
+  <section id="schedule-official">
+    <div class="toolbar"><div class="lefttools"><div class="pair"><button class="arrow" id="official-prev" type="button" aria-label="Previous month"><i data-lucide="chevron-left"></i></button><button class="arrow" id="official-next" type="button" aria-label="Next month"><i data-lucide="chevron-right"></i></button></div><span id="official-period" class="period"></span></div><span class="readonly"><i data-lucide="lock-keyhole"></i> 2027 review schedule · Read-only</span></div>
+    <div id="official-grid"></div>
+    <div class="legend"><span><i class="dot"></i>MSTE</span><span><i class="dot hge"></i>HGE</span><span><i class="dot psad"></i>PSAD</span><span><i class="dot exam"></i>Examinations</span></div>
+    <div class="detail-section"><h2 id="official-day-title"></h2><div class="details-list" id="official-day-details"></div></div>
+  </section>
+  <section id="schedule-personal" hidden>
+    <div class="toolbar"><div class="lefttools"><div class="pair"><button class="arrow" id="planner-prev" type="button" aria-label="Previous week"><i data-lucide="chevron-left"></i></button><button class="arrow" id="planner-next" type="button" aria-label="Next week"><i data-lucide="chevron-right"></i></button></div><span id="planner-period" class="period"></span><button type="button" class="app-secondary" id="planner-today">This week</button></div><button type="button" class="app-primary" id="planner-add"><i data-lucide="plus"></i> Plan session</button></div>
+    <div class="goalbar"><div><div class="label">Weekly review goal</div><strong id="planner-goal"></strong></div><button class="app-quiet" id="planner-edit-goal" type="button"><i data-lucide="pencil"></i> Edit</button></div>
+    <div id="planner-grid"></div>
+    <div class="legend"><span><i class="dot"></i>MSTE</span><span><i class="dot hge"></i>HGE</span><span><i class="dot psad"></i>PSAD</span><span><i class="dot neutral"></i>General / rest</span></div>
+  </section>
+</section>
+<dialog class="app-dialog" id="session-dialog"><div class="dialog-header"><h2 id="session-title">Plan session</h2><button class="app-quiet" type="button" id="session-close">Close</button></div><form id="session-form"><div class="form-grid"><label class="wide">Session name<input type="text" name="title" class="field" maxlength="250" required placeholder="e.g. Algebra practice problems"></label><label>Date<input type="date" name="date" class="field" required></label><label>Subject category<select name="subject" class="field"><option value="mste">MSTE</option><option value="hge">HGE</option><option value="psad">PSAD</option><option value="neutral">General</option></select></label><label>Start time<input type="time" name="start" required class="field"></label><label>End time<input type="time" name="end" required class="field"></label><label class="wide">Activity<select name="type" class="field"><option>Self-study</option><option>Learn / preview</option><option>Practice problems</option><option>Timed drills</option><option>Recall / review</option><option>Rest / buffer</option></select></label><label class="wide">Notes<textarea class="field" name="notes" maxlength="1000" placeholder="Optional materials, exercises, or goals"></textarea></label></div><label style="display:flex;align-items:center;gap:7px;margin-top:12px"><input name="done" type="checkbox"> Mark completed</label><p class="dialog-error" id="session-error" hidden></p><footer><button class="app-secondary" type="button" id="session-delete" hidden>Delete</button><button class="app-primary" type="submit">Save session</button></footer></form></dialog>
+<dialog class="app-dialog" id="goal-dialog"><div class="dialog-header"><h2>Weekly review goal</h2><button class="app-quiet" id="goal-close" type="button">Close</button></div><form id="goal-form"><label class="form-grid"><textarea class="field" required name="goal" maxlength="500" placeholder="What do you want to achieve this week?"></textarea></label><footer><button class="app-primary" type="submit">Save goal</button></footer></form></dialog>
+
+<div id="cele-subject-library" hidden>
+
+
+<div class="main">
+<div class="pagehead" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div><h1>Subject Library</h1><p class="subhead" id="lib-count"></p></div><button class="primary" type="button" id="lib-new-subject"><i data-lucide="plus"></i> Add subject</button></div>
+<div id="lib-collection" class="collection" aria-label="Subject categories"></div>
+<section id="lib-detail" class="subject-detail" hidden>
+  <div id="lib-detail-head" class="detail-head"></div>
+  <div class="topic-intro"><h3>Topics</h3><button id="lib-add-topic" class="primary cursor-interaction" type="button"><i data-lucide="plus" aria-hidden="true"></i> Add topic</button></div>
+  <form id="lib-topic-form" class="entryform" hidden><input id="lib-topic-input" aria-label="Topic name" placeholder="New topic" required maxlength="100"><button type="submit" class="primary cursor-interaction">Add</button><button type="button" id="lib-topic-cancel" class="quiet cursor-interaction">Cancel</button></form>
+  <div id="lib-topics" aria-live="polite"></div>
+</section>
+<section class="exams">
+  <div class="examhead"><h2>Exam deadlines</h2><span class="small">2027 review schedule</span></div>
+  <div id="lib-exams" class="examlist" aria-label="Examination dates"></div>
+</section>
+</div>
+
+</div>
+<div id="cele-focus-studio" hidden>
+
+
+<div class="main">
+<div class="titleline"><h1>Focus</h1><span class="daylabel" id="focus-date"></span></div>
+<div class="tabs" role="group" aria-label="Focus view"><button class="tab cursor-interaction" data-view="timer" aria-pressed="true" type="button"><i data-lucide="timer" aria-hidden="true"></i> Timer</button><button class="tab cursor-interaction" data-view="insights" aria-pressed="false" type="button"><i data-lucide="chart-no-axes-column" aria-hidden="true"></i> Insights</button></div>
+<section id="focus-timer-panel">
+ <div class="timer-layout">
+  <section class="timer-surface" aria-label="Focus timer">
+   <div class="timer-top"><div class="pillset" role="group" aria-label="Timer mode"><button type="button" class="cursor-interaction" data-mode="pomodoro" aria-pressed="true">Pomodoro</button><button type="button" class="cursor-interaction" data-mode="stopwatch" aria-pressed="false">Stopwatch</button></div><select id="focus-duration" class="duration-select" aria-label="Focus duration"><option value="15">15 min</option><option value="25" selected>25 min</option><option value="45">45 min</option><option value="60">60 min</option></select></div>
+   <div class="phase-choices" id="focus-phases" role="group" aria-label="Pomodoro phase"><button class="cursor-interaction" type="button" data-phase="focus" aria-pressed="true">Focus</button><button class="cursor-interaction" type="button" data-phase="short" aria-pressed="false">Short break</button><button class="cursor-interaction" type="button" data-phase="long" aria-pressed="false">Long break</button></div>
+   <div id="focus-dial" class="dial" style="--pct:0%"><div class="dialinner"><span class="digits" id="focus-clock" role="timer">25:00</span><span class="dialstatus" id="focus-status">Focus session</span></div></div>
+   <div class="subjectfield"><label for="focus-subject">What are you studying?</label><select id="focus-subject"></select></div>
+   <div class="actions"><button id="focus-start" class="primary cursor-interaction" type="button"><i data-lucide="play" aria-hidden="true"></i> Start</button><button id="focus-finish" class="secondary cursor-interaction" type="button" disabled><i data-lucide="check" aria-hidden="true"></i> Finish &amp; log</button><button id="focus-reset" class="secondary cursor-interaction" type="button" aria-label="Reset timer" disabled><i data-lucide="rotate-ccw" aria-hidden="true"></i></button></div>
+   <p class="sessionmsg" id="focus-message" aria-live="polite"></p><button type="button" id="focus-config-open" class="quiet" style="margin:0 auto"><i data-lucide="settings-2"></i> Timer settings</button>
+  </section>
+  <section>
+   <div class="today-top"><h2 class="section-h">Today's focus</h2><button class="quiet cursor-interaction" data-view="insights" type="button">View insights <i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div>
+   <div class="daily-total"><p class="label">Total focused time</p><div class="total-line"><strong id="focus-today-total">0s</strong><span id="focus-today-sessions">0 sessions</span></div><div id="focus-today-split"></div></div>
+   <div class="logtitle"><h3>Session history</h3><button class="quiet" type="button" id="focus-manual">+ Log time</button></div><div id="focus-today-log" class="log"></div>
+   <p class="sample-note">Your focus sessions are recorded locally on this device.</p>
+  </section>
+ </div>
+</section>
+<section id="focus-insights-panel" hidden>
+ <div class="insight-head"><span class="label">Study time by date</span><div class="pillset" role="group" aria-label="Insight period"><button type="button" class="cursor-interaction" data-period="day" aria-pressed="true">Day</button><button type="button" class="cursor-interaction" data-period="week" aria-pressed="false">Week</button><button type="button" class="cursor-interaction" data-period="month" aria-pressed="false">Month</button></div></div>
+ <div class="insight-layout">
+  <section class="heatcard"><div class="monthhead"><h2 class="monthname" id="focus-monthname"></h2><div class="monthnav"><button type="button" id="focus-prev" class="arrow cursor-interaction" aria-label="Previous month"><i data-lucide="chevron-left" aria-hidden="true"></i></button><button type="button" id="focus-next" class="arrow cursor-interaction" aria-label="Next month"><i data-lucide="chevron-right" aria-hidden="true"></i></button></div></div>
+  <div id="focus-heatmap" class="heatmap" aria-label="Focus time calendar"></div>
+  <div class="heatlegend"><div class="scale" aria-label="Color scale: no study, under 2 hours, 2 to 4 hours, 4 to 6 hours, 6 or more hours"><span>0h</span><span class="swatch"></span><span class="swatch lvl1"></span><span class="swatch lvl2"></span><span class="swatch lvl3"></span><span class="swatch lvl4"></span><span>6h+</span></div><span id="focus-monthtotal" class="monthtotal"></span></div></section>
+  <section class="insight-detail" id="focus-detail" aria-live="polite"></section>
+ </div>
+ <section class="detail-log" id="focus-detail-log"></section>
+ <p class="sample-note">Focus time excludes breaks and paused time. Imported older logs may not include start and finish times.</p>
+</section>
+</div>
+
+</div>
+<div id="cele-practice-exam-studio" hidden>
+
+
+<div class="main">
+<section id="pe-practice">
+ <div class="pagehead"><h1>Practice</h1><span class="muted">Your question bank</span></div>
+ <div class="tabs" role="group" aria-label="Practice type"><button class="tab cursor-interaction" type="button" data-bank="quiz" aria-pressed="true"><i data-lucide="layers" aria-hidden="true"></i> Quiz Bank</button><button class="tab cursor-interaction" type="button" data-bank="yield" aria-pressed="false"><i data-lucide="zap" aria-hidden="true"></i> High Yield</button><button class="tab cursor-interaction" type="button" data-bank="ref" aria-pressed="false"><i data-lucide="file-text" aria-hidden="true"></i> CE Ref Exam Sheet</button></div>
+ <div id="pe-practice-content" aria-live="polite"></div>
+</section>
+<section id="pe-tracker" hidden>
+ <div class="pagehead"><h1>Exam Tracker</h1><span class="muted">2027 review program</span></div>
+ <div id="pe-exam-content" aria-live="polite"></div>
+</section>
+</div>
+
+</div></main><dialog class="app-dialog" id="focus-config-dialog"><div class="dialog-header"><h2>Pomodoro settings</h2><button type="button" class="app-quiet" id="focus-config-close">Close</button></div><form id="focus-config-form"><div class="form-grid"><label>Focus (minutes)<input class="field" name="focus" type="number" min="1" max="240" required></label><label>Short break (minutes)<input class="field" name="short" type="number" min="1" max="240" required></label><label>Long break (minutes)<input class="field" name="long" type="number" min="1" max="240" required></label></div><footer><button class="app-primary" type="submit">Save settings</button></footer></form></dialog><footer class="app-footer">CELE Review HQ · Personal workspace · Data stored on this device</footer>
+<div id="app-toast" class="app-toast" role="status" hidden></div>
+<noscript><div style="padding:24px">Enable JavaScript to use Review HQ.</div></noscript></body></html>

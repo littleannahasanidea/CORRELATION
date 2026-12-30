@@ -1,0 +1,171 @@
+
+#cele-practice-exam-studio{color-scheme:light dark;--page:light-dark(#f6f6f2,#171b1c);--paper:light-dark(#fff,#222728);--ink:light-dark(#262c33,#eef0ed);--muted:light-dark(#747b7b,#acb4b3);--line:light-dark(#e9e9e4,#3a4141);--soft:light-dark(#efefe9,#2b3131);--nav:light-dark(#fdfdfa,#202627);--forest:light-dark(#38674e,#a9d9b6);--forestbg:light-dark(#e7f0e7,#293d30);--bluet:light-dark(#315f8a,#b1cff0);--bluebg:light-dark(#e4edf7,#293c4e);--redt:light-dark(#99464a,#f2b1b4);--redbg:light-dark(#faebeb,#462c30);--green:light-dark(#659278,#9fcbae);--blue:light-dark(#6696c3,#95bce4);--red:light-dark(#c5787d,#df9ba0);font:13px/1.5 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--page);color:var(--ink);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-sizing:border-box}
+#cele-practice-exam-studio *{box-sizing:border-box}
+#cele-practice-exam-studio [hidden]{display:none!important}
+#cele-practice-exam-studio h1,#cele-practice-exam-studio h2,#cele-practice-exam-studio h3,#cele-practice-exam-studio p{margin:0}
+#cele-practice-exam-studio button,#cele-practice-exam-studio select,#cele-practice-exam-studio input,#cele-practice-exam-studio textarea{font:inherit;color:inherit}
+#cele-practice-exam-studio button:disabled{opacity:.5}
+#cele-practice-exam-studio .chrome{display:flex;align-items:center;gap:27px;padding:0 30px;min-height:69px;border-bottom:1px solid var(--line);background:var(--nav)}
+#cele-practice-exam-studio .brand{display:flex;align-items:center;gap:9px;white-space:nowrap;font-weight:650;font-size:15px;letter-spacing:-.5px}
+#cele-practice-exam-studio .monogram{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:light-dark(#263b33,#d3e7d8);color:light-dark(#e5f3e5,#24352b);font-size:15px;letter-spacing:-1px;font-weight:700}
+#cele-practice-exam-studio .navlinks{display:flex;gap:21px;align-self:stretch;flex:1;min-width:0}
+#cele-practice-exam-studio .navitem{display:flex;align-items:center;position:relative;color:var(--muted);white-space:nowrap;font-size:12px;font-weight:500;background:none;border:0;padding:0}
+#cele-practice-exam-studio .navitem.active{color:var(--ink);font-weight:650}
+#cele-practice-exam-studio .navitem.active:after{position:absolute;content:"";height:2px;background:var(--forest);bottom:0;left:0;right:0}
+#cele-practice-exam-studio .avatar{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--forestbg);color:var(--forest);display:grid;place-items:center;font-size:11px;font-weight:600;flex-shrink:0}
+#cele-practice-exam-studio .main{padding:29px 30px 36px;max-width:1200px;margin:auto}
+#cele-practice-exam-studio .pagehead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+#cele-practice-exam-studio h1{font-size:clamp(27px,3vw,35px);letter-spacing:-1.5px;line-height:1.2;font-weight:560}
+#cele-practice-exam-studio .muted{font-size:12px;color:var(--muted)}
+#cele-practice-exam-studio .tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:22px;flex-wrap:wrap}
+#cele-practice-exam-studio .tab{display:flex;align-items:center;gap:7px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font-size:13px;font-weight:500;padding:0 0 12px}
+#cele-practice-exam-studio .tab svg{width:16px;height:16px}
+#cele-practice-exam-studio .tab[aria-pressed="true"]{color:var(--ink);border-color:var(--forest);font-weight:650}
+#cele-practice-exam-studio .primary,#cele-practice-exam-studio .secondary,#cele-practice-exam-studio .quiet{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;font-size:12px;font-weight:550;border-radius:8px}
+#cele-practice-exam-studio .primary{background:light-dark(#305341,#b8dcbe);color:light-dark(#fff,#22392a);border:0;padding:9px 13px;min-height:36px;font-weight:600}
+#cele-practice-exam-studio .primary svg,#cele-practice-exam-studio .secondary svg,#cele-practice-exam-studio .quiet svg{width:14px;height:14px;flex-shrink:0}
+#cele-practice-exam-studio .secondary{background:var(--paper);border:1px solid var(--line);padding:8px 10px;color:var(--ink);min-height:35px}
+#cele-practice-exam-studio .quiet{background:none;border:0;color:var(--muted);padding:6px 5px}
+#cele-practice-exam-studio .quiet.green{color:var(--forest)}
+#cele-practice-exam-studio .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:24px;align-items:start}
+#cele-practice-exam-studio .surface{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:19px 18px}
+#cele-practice-exam-studio .sectiontitle{font-size:18px;font-weight:600;letter-spacing:-.4px;line-height:1.25}
+#cele-practice-exam-studio .subtitle{color:var(--muted);font-size:12px;margin-top:6px}
+#cele-practice-exam-studio .field-label{font-size:11px;color:var(--muted);display:block;margin-bottom:6px;font-weight:500}
+#cele-practice-exam-studio .category-choice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#cele-practice-exam-studio .mste{--color:var(--green);--tint:var(--forestbg);--cat-ink:var(--forest)}
+#cele-practice-exam-studio .hge{--color:var(--blue);--tint:var(--bluebg);--cat-ink:var(--bluet)}
+#cele-practice-exam-studio .psad{--color:var(--red);--tint:var(--redbg);--cat-ink:var(--redt)}
+#cele-practice-exam-studio .catpick{min-height:57px;background:var(--tint);color:var(--cat-ink);border:1px solid transparent;border-radius:8px;padding:8px 6px;text-align:center}
+#cele-practice-exam-studio .catpick b{display:block;font-size:13px;font-weight:650}
+#cele-practice-exam-studio .catpick span{font-size:11px;display:block;margin-top:3px}
+#cele-practice-exam-studio .catpick[aria-pressed="true"]{box-shadow:inset 0 0 0 1.5px var(--cat-ink)}
+#cele-practice-exam-studio .select-row{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:14px}
+#cele-practice-exam-studio .formlabel{display:grid;gap:6px;color:var(--muted);font-size:12px;min-width:0}
+#cele-practice-exam-studio select,#cele-practice-exam-studio .field,#cele-practice-exam-studio textarea{width:100%;min-width:0;background:var(--page);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:9px 9px;font-size:13px}
+#cele-practice-exam-studio textarea{min-height:80px;resize:vertical}
+#cele-practice-exam-studio .widebutton{width:100%;margin-top:17px;min-height:42px}
+#cele-practice-exam-studio .quick-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-top:13px;color:var(--muted);font-size:11px}
+#cele-practice-exam-studio .bank-top{display:flex;justify-content:space-between;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap}
+#cele-practice-exam-studio .bank-top h2{font-size:18px;font-weight:600;letter-spacing:-.4px}
+#cele-practice-exam-studio .bank-actions{display:flex;gap:5px;flex-wrap:wrap}
+#cele-practice-exam-studio .banklist{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#cele-practice-exam-studio .bankrow{display:flex;align-items:center;gap:10px;padding:12px;border-bottom:1px solid var(--line)}
+#cele-practice-exam-studio .bankrow:last-child{border:0}
+#cele-practice-exam-studio .bankrow .cat-stripe{width:4px;height:35px;border-radius:3px;background:var(--color);flex-shrink:0}
+#cele-practice-exam-studio .bankrow .bankbody{flex:1;min-width:0}
+#cele-practice-exam-studio .bankbody b{display:block;font-size:12px;line-height:1.4;font-weight:550}
+#cele-practice-exam-studio .bankbody small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+#cele-practice-exam-studio .bankrow .badge{color:var(--cat-ink);background:var(--tint);font-size:11px;padding:3px 6px;border-radius:5px;flex-shrink:0}
+#cele-practice-exam-studio .history{margin-top:23px}
+#cele-practice-exam-studio .history h2{font-size:17px;font-weight:600;letter-spacing:-.3px;margin-bottom:10px}
+#cele-practice-exam-studio .attempt{background:var(--paper);border-bottom:1px solid var(--line);padding:12px 13px;display:flex;align-items:center;justify-content:space-between;gap:11px}
+#cele-practice-exam-studio .attempt:last-child{border:0}
+#cele-practice-exam-studio .attempt strong{font-size:13px;font-weight:550;display:block}
+#cele-practice-exam-studio .attempt small{font-size:11px;color:var(--muted);display:block;margin-top:2px}
+#cele-practice-exam-studio .attempt .score{font-size:16px;font-weight:600;white-space:nowrap}
+#cele-practice-exam-studio .empty{font-size:12px;color:var(--muted);padding:15px}
+#cele-practice-exam-studio .editor{margin-bottom:17px}
+#cele-practice-exam-studio .editorhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}
+#cele-practice-exam-studio .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 13px}
+#cele-practice-exam-studio .fields .wide{grid-column:1/-1}
+#cele-practice-exam-studio .formfoot{display:flex;justify-content:flex-end;gap:8px;margin-top:14px;flex-wrap:wrap}
+#cele-practice-exam-studio .error{font-size:12px;color:var(--redt);margin-top:8px}
+#cele-practice-exam-studio .quiz-box{max-width:700px;margin:auto}
+#cele-practice-exam-studio .quiz-head{display:flex;justify-content:space-between;gap:9px;align-items:center;margin-bottom:13px}
+#cele-practice-exam-studio .quiz-head .muted{font-size:12px}
+#cele-practice-exam-studio .track{height:4px;background:var(--soft);border-radius:4px;margin:8px 0 22px;overflow:hidden}
+#cele-practice-exam-studio .track span{height:100%;background:var(--forest);display:block}
+#cele-practice-exam-studio .questiontitle{font-size:20px;line-height:1.35;font-weight:550;letter-spacing:-.3px;margin:9px 0 17px}
+#cele-practice-exam-studio .choice{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--paper);border:1px solid var(--line);padding:11px 13px;border-radius:8px;margin-top:8px;font-size:13px}
+#cele-practice-exam-studio .choice[aria-pressed="true"]{border-color:var(--forest);background:var(--forestbg)}
+#cele-practice-exam-studio .choice.correct{background:var(--forestbg);color:var(--forest);border-color:var(--forest)}
+#cele-practice-exam-studio .choice.wrong{background:var(--redbg);color:var(--redt);border-color:var(--red)}
+#cele-practice-exam-studio .letter{width:25px;height:25px;border-radius:6px;display:grid;place-items:center;background:var(--soft);font-size:12px;font-weight:600;flex-shrink:0}
+#cele-practice-exam-studio .feedback{padding:12px 13px;background:var(--page);border-radius:8px;margin-top:14px;font-size:12px;color:var(--ink)}
+#cele-practice-exam-studio .result-score{font-size:43px;font-weight:550;letter-spacing:-1.5px;line-height:1.1;margin:14px 0 4px}
+#cele-practice-exam-studio .sheet-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:17px;flex-wrap:wrap}
+#cele-practice-exam-studio .sheet-top select{width:auto;min-width:180px}
+#cele-practice-exam-studio .sheet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#cele-practice-exam-studio .sheetcat{background:var(--tint);color:var(--cat-ink);border-radius:12px;padding:15px 16px;min-width:0}
+#cele-practice-exam-studio .sheetcat h3{font-size:21px;font-weight:560;letter-spacing:-.5px}
+#cele-practice-exam-studio .sheetcat .m{font-size:12px;margin-top:6px}
+#cele-practice-exam-studio .sheetcat .sheetbuttons{display:flex;gap:6px;margin-top:15px;flex-wrap:wrap}
+#cele-practice-exam-studio .sheetcat .secondary{font-size:11px;color:var(--cat-ink);background:transparent;border-color:color-mix(in srgb,var(--cat-ink) 30%,transparent)}
+#cele-practice-exam-studio .sheetcat .primary{color:var(--paper);background:var(--cat-ink);font-size:11px}
+#cele-practice-exam-studio .answer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 15px;margin-top:13px}
+#cele-practice-exam-studio .answer-row{display:flex;align-items:center;gap:5px;border-bottom:1px solid var(--line);padding:7px 0;min-width:0}
+#cele-practice-exam-studio .answer-row .question-num{width:25px;color:var(--muted);font-weight:550;flex-shrink:0}
+#cele-practice-exam-studio .bubble{width:31px;min-height:31px;border:1px solid var(--line);background:var(--paper);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:550}
+#cele-practice-exam-studio .bubble[aria-pressed="true"]{background:var(--forest);color:var(--paper);border-color:var(--forest)}
+#cele-practice-exam-studio .answer-row .keyselect{width:68px;padding:6px;margin-left:4px}
+#cele-practice-exam-studio .record-header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+#cele-practice-exam-studio .record-header .small{font-size:11px;color:var(--muted)}
+#cele-practice-exam-studio .exam-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:26px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:21px 19px;margin-bottom:25px;align-items:center}
+#cele-practice-exam-studio .exam-hero .period{font-size:11px;color:var(--muted);margin-bottom:5px}
+#cele-practice-exam-studio .exam-hero h2{font-weight:600;font-size:18px;letter-spacing:-.4px;line-height:1.3}
+#cele-practice-exam-studio .scoreline{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin:11px 0 6px}
+#cele-practice-exam-studio .scoreline b{font-size:43px;font-weight:550;letter-spacing:-1.7px;line-height:1.05}
+#cele-practice-exam-studio .scoreline span{font-size:11px;color:var(--muted)}
+#cele-practice-exam-studio .change{font-size:12px;color:var(--forest);margin-top:7px}
+#cele-practice-exam-studio .chartnote{font-size:11px;color:var(--muted);margin-bottom:12px}
+#cele-practice-exam-studio .barrow{display:grid;grid-template-columns:42px minmax(0,1fr) 43px;align-items:center;gap:8px;margin:12px 0}
+#cele-practice-exam-studio .barrow .catname{font-size:11px;font-weight:600;color:var(--cat-ink)}
+#cele-practice-exam-studio .barrow .bar{height:8px;border-radius:4px;background:var(--soft);position:relative}
+#cele-practice-exam-studio .barrow .bar>span{height:100%;background:var(--color);border-radius:4px;display:block}
+#cele-practice-exam-studio .barrow .targetmark{position:absolute;top:-3px;height:14px;border-left:1.5px solid var(--ink)}
+#cele-practice-exam-studio .barrow .pct{font-size:12px;font-weight:600;text-align:right}
+#cele-practice-exam-studio .exam-table{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+#cele-practice-exam-studio .examline{display:grid;grid-template-columns:minmax(132px,1.8fr) repeat(4,minmax(44px,.6fr)) minmax(65px,.64fr);gap:7px;padding:13px 12px;align-items:center;border-bottom:1px solid var(--line);font-size:12px}
+#cele-practice-exam-studio .examline:last-child{border:0}
+#cele-practice-exam-studio .examline.thead{background:var(--soft);color:var(--muted);font-size:11px;font-weight:550;padding:10px 12px}
+#cele-practice-exam-studio .examline.selected{background:light-dark(#f1f7f0,#26332b)}
+#cele-practice-exam-studio .examline .name-button{text-align:left;border:0;background:none;padding:0;min-width:0;font-size:12px;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+#cele-practice-exam-studio .name-button small{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:3px}
+#cele-practice-exam-studio .score-cell{text-align:center;font-size:12px;font-weight:550;white-space:nowrap;min-width:0}
+#cele-practice-exam-studio .score-cell.mste,#cele-practice-exam-studio .score-cell.hge,#cele-practice-exam-studio .score-cell.psad{color:var(--cat-ink)}
+#cele-practice-exam-studio .mob-label{display:none}
+#cele-practice-exam-studio .score-cell .blank{color:var(--muted)}
+#cele-practice-exam-studio .score-edit{font-size:11px;text-align:right;padding:5px 0;white-space:normal;background:none;border:0;color:var(--forest);font-weight:550}
+#cele-practice-exam-studio .scorefields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+#cele-practice-exam-studio .score-field{background:var(--tint);border-radius:9px;padding:10px;min-width:0}
+#cele-practice-exam-studio .score-field strong{color:var(--cat-ink);font-size:13px;font-weight:600;display:block;margin-bottom:8px}
+#cele-practice-exam-studio .score-field label{margin-top:6px}
+#cele-practice-exam-studio .coverage{margin-top:16px}
+#cele-practice-exam-studio .coverage-list{columns:2;list-style-position:inside;margin:11px 0 0;padding:0;font-size:12px;color:var(--muted)}
+#cele-practice-exam-studio .coverage-list li{margin:4px 0;break-inside:avoid;overflow-wrap:anywhere}
+#cele-practice-exam-studio .small-note{font-size:11px;color:var(--muted);margin-top:11px}
+@media(max-width:850px){
+ #cele-practice-exam-studio .chrome{padding:12px 18px;gap:14px;flex-wrap:wrap}
+ #cele-practice-exam-studio .navlinks{order:3;flex-basis:100%;gap:18px;min-height:29px;flex-wrap:wrap}
+ #cele-practice-exam-studio .avatar{margin-left:auto}
+ #cele-practice-exam-studio .main{padding:24px 18px 28px}
+ #cele-practice-exam-studio .layout{gap:15px}
+ #cele-practice-exam-studio .surface{padding:15px 13px}
+ #cele-practice-exam-studio .sheetcat{padding:13px 12px}
+ #cele-practice-exam-studio .exam-hero{gap:16px;padding:18px 15px}
+}
+@media(max-width:620px){
+ #cele-practice-exam-studio .main{padding:21px 14px 25px}
+ #cele-practice-exam-studio .navlinks{gap:13px}
+ #cele-practice-exam-studio .navitem{font-size:11px;padding-bottom:7px}
+ #cele-practice-exam-studio .tabs{gap:17px}
+ #cele-practice-exam-studio .tab{font-size:12px;gap:5px}
+ #cele-practice-exam-studio .tab svg{width:14px;height:14px}
+ #cele-practice-exam-studio .layout,#cele-practice-exam-studio .exam-hero{grid-template-columns:1fr;gap:20px}
+ #cele-practice-exam-studio .sheet-grid{grid-template-columns:1fr}
+ #cele-practice-exam-studio .answer-grid{grid-template-columns:1fr}
+ #cele-practice-exam-studio .fields{grid-template-columns:1fr}
+ #cele-practice-exam-studio .scorefields{grid-template-columns:1fr}
+ #cele-practice-exam-studio select,#cele-practice-exam-studio .field,#cele-practice-exam-studio textarea{font-size:16px}
+ #cele-practice-exam-studio .examline{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;padding:13px 11px}
+ #cele-practice-exam-studio .examline.thead{display:none}
+ #cele-practice-exam-studio .examline .name-button{grid-column:1 / span 3;align-self:start;font-size:13px}
+ #cele-practice-exam-studio .score-edit{grid-column:4;grid-row:1;align-self:start}
+ #cele-practice-exam-studio .score-cell{grid-row:2;text-align:left}
+ #cele-practice-exam-studio .mob-label{display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
+ #cele-practice-exam-studio .coverage-list{columns:1}
+}
+
+#cele-practice-exam-studio .other{--color:var(--muted);--tint:var(--soft);--cat-ink:var(--muted)}#cele-practice-exam-studio .category-choice{grid-template-columns:repeat(auto-fit,minmax(72px,1fr))}
+#cele-practice-exam-studio{border:0!important;border-radius:0!important;background:transparent!important;overflow:visible!important;font-size:14px}

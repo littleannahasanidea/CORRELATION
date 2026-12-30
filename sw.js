@@ -1,7 +1,7 @@
 /* Cache only assets for this application and this scope. */
 const PREFIX='cele-review-hq-unified:'+self.registration.scope+':';
-const CACHE=PREFIX+'v2.0.0';
-const ASSETS=['./','./index.html','./manifest.webmanifest','./base.css','./home.css','./schedule.css','./library.css','./focus.css','./practice.css','./seeds.js','./icons.js','./data.js','./home.js','./schedule.js','./library.js','./focus.js','./practice.js','./install.js','./icons/icon-192.png','./icons/icon-512.png'];
+const CACHE=PREFIX+'v2.0.1';
+const ASSETS=['./','./index.html','./manifest.webmanifest','./base.css','./home.css','./schedule.css','./library.css','./focus.css','./practice.css','./seeds.js','./icons.js','./data.js','./home.js','./schedule.js','./library.js','./focus.js','./practice.js','./install.js','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
